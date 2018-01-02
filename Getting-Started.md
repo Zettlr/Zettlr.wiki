@@ -1,5 +1,3 @@
-# Zettlr: Getting started
-
 Thank you for choosing Zettlr to be your reliable companion for writing scientific texts and taking notes. I have been developing the app primarily for myself because I was in dire need of an editor that not only feels like a better Notepad but actually comes built-in with a great deal of different options that can be used to enhance the writing process and ease low-level tasks to an extent where this does not block your creativity or writing process.
 
 With Zettlr, you'll be able to do a variety of tasks, but the main aim of Zettlr can be boiled down to this simple statement:
